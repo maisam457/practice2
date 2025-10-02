@@ -1,1 +1,1 @@
-console.log("Hello from Maisa’s Git practice!");
+console.log("Practicing branches and merges!");
